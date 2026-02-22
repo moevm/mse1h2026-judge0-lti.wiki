@@ -1,0 +1,1 @@
+![alt](https://github.com/moevm/mse1h2026-judge0-lti/blob/main/assets/ui_mockup.png)
