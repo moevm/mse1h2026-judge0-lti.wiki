@@ -1,4 +1,4 @@
-Welcome to the mse1h2026-judge0-lti wiki!
+Вики страница проекта №6 Интерфейсы LTI для judge0 (mse1h2026-judge0-lti).
 
 ## Документация
 
